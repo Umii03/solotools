@@ -1,4 +1,6 @@
 import ExpansionUtilityClient from "./ExpansionUtilityClient";
+import ToolContentSections from "./ToolContentSections";
+import SiteFooter from "./SiteFooter";
 
 export default function ExpansionUtilityPage({
   title,
@@ -8,6 +10,12 @@ export default function ExpansionUtilityPage({
   category,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const schema = {
     "@context": "https://schema.org",
@@ -99,6 +107,16 @@ export default function ExpansionUtilityPage({
           </p>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
+      <SiteFooter />
     </main>
   );
 }

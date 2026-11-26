@@ -1,4 +1,6 @@
 import PdfRasterToolClient from "./PdfRasterToolClient";
+import ToolContentSections from "./ToolContentSections";
+import SiteFooter from "./SiteFooter";
 import PdfEditToolClient from "./PdfEditToolClient";
 import OrganizePdfClient from "./OrganizePdfClient";
 
@@ -10,6 +12,12 @@ export default function PdfPowerToolPage({
   group,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
   note,
 }) {
   const schema = {
@@ -114,6 +122,15 @@ export default function PdfPowerToolPage({
         </div>
       </section>
 
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
+
       <section className="mx-auto max-w-4xl px-5 py-12">
         <h2 className="text-2xl font-bold">
           More PDF Tools
@@ -156,6 +173,7 @@ export default function PdfPowerToolPage({
           Browse all PDF Tools -&gt;
         </a>
       </section>
+      <SiteFooter />
     </main>
   );
 }

@@ -1,4 +1,6 @@
 import GrowthCalculatorClient from "./GrowthCalculatorClient";
+import ToolContentSections from "./ToolContentSections";
+import SiteFooter from "./SiteFooter";
 
 export default function GrowthCalculatorPage({
   title,
@@ -7,6 +9,12 @@ export default function GrowthCalculatorPage({
   mode,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
   note,
 }) {
   const schema = {
@@ -98,6 +106,15 @@ export default function GrowthCalculatorPage({
         </div>
       </section>
 
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
+
       <section className="mx-auto max-w-4xl px-5 py-12">
         <a
           href="/calculators/"
@@ -106,6 +123,7 @@ export default function GrowthCalculatorPage({
           Browse all calculators -&gt;
         </a>
       </section>
+      <SiteFooter />
     </main>
   );
 }

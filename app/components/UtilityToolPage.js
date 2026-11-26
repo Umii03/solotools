@@ -1,4 +1,5 @@
 import UtilityToolkitClient from "./UtilityToolkitClient";
+import ToolContentSections from "./ToolContentSections";
 
 export default function UtilityToolPage({
   title,
@@ -8,6 +9,12 @@ export default function UtilityToolPage({
   section,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const structuredData = {
     "@context": "https://schema.org",
@@ -108,6 +115,15 @@ export default function UtilityToolPage({
           </p>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
 
       <section className="mx-auto max-w-4xl px-5 py-12">
         <h2 className="text-2xl font-bold">

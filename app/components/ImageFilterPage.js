@@ -1,4 +1,6 @@
 import ImageFilterClient from "./ImageFilterClient";
+import ToolContentSections from "./ToolContentSections";
+import SiteFooter from "./SiteFooter";
 
 export default function ImageFilterPage({
   title,
@@ -7,6 +9,12 @@ export default function ImageFilterPage({
   mode,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const schema = {
     "@context": "https://schema.org",
@@ -94,6 +102,16 @@ export default function ImageFilterPage({
           </p>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
+      <SiteFooter />
     </main>
   );
 }

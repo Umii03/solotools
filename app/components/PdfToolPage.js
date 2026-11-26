@@ -1,4 +1,5 @@
 import PdfToolkitClient from "./PdfToolkitClient";
+import ToolContentSections from "./ToolContentSections";
 
 export default function PdfToolPage({
   title,
@@ -8,6 +9,12 @@ export default function PdfToolPage({
   imageType = "all",
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const structuredData = {
     "@context": "https://schema.org",
@@ -113,6 +120,15 @@ export default function PdfToolPage({
           </p>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
 
       <section className="mx-auto max-w-4xl px-5 py-12">
         <h2 className="text-2xl font-bold">

@@ -1,4 +1,5 @@
-﻿import ImageFormatConverter from "./ImageFormatConverter";
+import ImageFormatConverter from "./ImageFormatConverter";
+import ToolContentSections from "./ToolContentSections";
 
 export default function FormatConverterLanding({
   title,
@@ -12,6 +13,9 @@ export default function FormatConverterLanding({
   canonicalPath,
   whyText,
   specialNote,
+  sections,
+  examples,
+  extraFaq,
 }) {
   const structuredData = {
     "@context": "https://schema.org",
@@ -205,6 +209,13 @@ export default function FormatConverterLanding({
           </div>
         </div>
       </section>
+
+      <ToolContentSections
+        sections={sections}
+        examples={examples}
+        faq={extraFaq}
+        faqHeading="More questions about this conversion"
+      />
 
       <section className="mx-auto max-w-4xl px-5 py-12">
         <h2 className="text-2xl font-bold">

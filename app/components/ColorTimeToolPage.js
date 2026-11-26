@@ -1,4 +1,5 @@
 import ColorTimeToolClient from "./ColorTimeToolClient";
+import ToolContentSections from "./ToolContentSections";
 
 export default function ColorTimeToolPage({
   title,
@@ -7,6 +8,12 @@ export default function ColorTimeToolPage({
   categoryName,
   categoryHref,
   mode,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const schema = {
     "@context":
@@ -123,6 +130,15 @@ export default function ColorTimeToolPage({
           </a>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
 
       <footer className="border-t border-slate-200">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-slate-500 sm:flex-row sm:justify-between">

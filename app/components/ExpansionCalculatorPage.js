@@ -1,4 +1,6 @@
 import ExpansionCalculatorClient from "./ExpansionCalculatorClient";
+import ToolContentSections from "./ToolContentSections";
+import SiteFooter from "./SiteFooter";
 
 export default function ExpansionCalculatorPage({
   title,
@@ -7,6 +9,12 @@ export default function ExpansionCalculatorPage({
   mode,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
   note,
 }) {
   const schema = {
@@ -97,6 +105,16 @@ export default function ExpansionCalculatorPage({
           )}
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
+      <SiteFooter />
     </main>
   );
 }

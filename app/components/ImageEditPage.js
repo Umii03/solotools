@@ -1,4 +1,6 @@
 import ImageEditClient from "./ImageEditClient";
+import ToolContentSections from "./ToolContentSections";
+import SiteFooter from "./SiteFooter";
 
 export default function ImageEditPage({
   title,
@@ -7,6 +9,12 @@ export default function ImageEditPage({
   mode,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const schema = {
     "@context": "https://schema.org",
@@ -94,6 +102,16 @@ export default function ImageEditPage({
           </p>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
+      <SiteFooter />
     </main>
   );
 }

@@ -1,4 +1,5 @@
 import GeneralCalculatorClient from "./GeneralCalculatorClient";
+import ToolContentSections from "./ToolContentSections";
 
 export default function GeneralCalculatorPage({
   title,
@@ -7,6 +8,12 @@ export default function GeneralCalculatorPage({
   mode,
   infoTitle,
   infoText,
+  howTo,
+  howToTitle,
+  sections,
+  examples,
+  faq,
+  faqHeading,
 }) {
   const structuredData = {
     "@context": "https://schema.org",
@@ -106,6 +113,15 @@ export default function GeneralCalculatorPage({
           </p>
         </div>
       </section>
+
+      <ToolContentSections
+        howToTitle={howToTitle}
+        howTo={howTo}
+        sections={sections}
+        examples={examples}
+        faq={faq}
+        faqHeading={faqHeading}
+      />
 
       <section className="mx-auto max-w-4xl px-5 py-12">
         <h2 className="text-2xl font-bold">
