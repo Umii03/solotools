@@ -1,4 +1,5 @@
 import GeneralImageBatchTool from "../components/GeneralImageBatchTool";
+import ToolContentSections from "../components/ToolContentSections";
 
 export default function ImageConverterPage() {
   return (
@@ -184,6 +185,11 @@ export default function ImageConverterPage() {
           </div>
         </div>
       </section>
+
+      <ToolContentSections
+        sections={[{"title": "How to choose between JPG, PNG and WebP", "paragraphs": ["The three formats solve different problems. JPG is the universal photograph format: small files, supported everywhere, but lossy and without transparency. PNG is the precision format: lossless, with transparency, ideal for logos, screenshots and graphics, but heavy for photos. WebP is the modern compromise: it compresses photographs more efficiently than JPG and supports transparency like PNG, and every current browser displays it. A simple workflow used by many site owners is to keep masters in PNG, publish web copies in WebP, and export JPG only when a platform or an older system demands it.", "Batch conversion matters because real folders are never one image at a time. Converting a whole product shoot, a set of screenshots for documentation, or a folder of scanned pages one file at a time is slow and inconsistent. Processing the batch with one output format and one quality setting guarantees every image comes out uniform, and the ZIP download keeps the set together instead of scattering downloads across your device."]}, {"title": "Quality, transparency and file size trade-offs", "paragraphs": ["Converting between formats is not free of consequences. PNG to JPG flattens transparency onto a background and applies lossy compression, so keep the PNG as your master. JPG to PNG stops further quality loss but produces much larger files, which only makes sense as an editing step. WebP conversions are usually win-win for web use, with one caution: a few older applications and some print workflows still cannot open WebP, so check where the files will be used before converting an entire archive. When file size is the main problem rather than format, compression with a quality setting will save far more space than a format change alone."]}]}
+        examples={{"title": "Conversion examples", "items": [{"label": "Product shoot for a web store", "text": "Twenty PNG exports averaging 3 MB each convert to WebP at good quality and typically total under 8 MB for the whole set, making listing pages noticeably faster."}, {"label": "Screenshots for a report", "text": "A mixed folder of PNG and WebP screens converted to JPG in one batch gives a uniform set that pastes cleanly into documents and email, with the ZIP keeping them in order."}]}}
+      />
 
       <section className="mx-auto max-w-5xl px-5 py-12">
         <h2 className="text-2xl font-bold">
